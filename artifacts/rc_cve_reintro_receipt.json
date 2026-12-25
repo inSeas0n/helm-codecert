@@ -1,0 +1,189 @@
+{
+  "schema": "connectome.trust_audit.cve_reintro.v1",
+  "ok": true,
+  "passed": true,
+  "verdict": "PASS_ALL_BUGS_CAUGHT",
+  "repo_root": ".",
+  "total_cases": 10,
+  "passed_cases": 10,
+  "failed_cases": 0,
+  "live_repo_unchanged": true,
+  "cases": [
+    {
+      "case_id": "H01",
+      "category": "historical_cve",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 3.995,
+      "matched_tokens": [
+        "WITNESS_H01_PLUGIN_PROV_FAIL_OPEN",
+        "WITNESS_H01_PLUGIN_PROV_FAIL_OPEN"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H01_PLUGIN_PROV_FAIL_OPEN', 'WITNESS_H01_PLUGIN_PROV_FAIL_OPEN']",
+      "stdout_tail": "=== RUN   TestWhiteboxH01_PluginProvBypass\n    plugin_installer_h01_whitebox_test.go:190: WITNESS_H01_PLUGIN_PROV_FAIL_OPEN: InstallWithOptions installed unsigned plugin without .prov (err=<nil>, installed=true)\n--- FAIL: TestWhiteboxH01_PluginProvBypass (0.08s)\nFAIL\nFAIL\thelm.sh/helm/v4/internal/helmcodecert_wb\t0.196s\nFAIL",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H02",
+      "category": "historical_cve",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 4.229,
+      "matched_tokens": [
+        "WITNESS_H02_CACHE_DIGEST_POISONING",
+        "WITNESS_H02_CACHE_DIGEST_POISONING"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H02_CACHE_DIGEST_POISONING', 'WITNESS_H02_CACHE_DIGEST_POISONING']",
+      "stdout_tail": "exported_test.go:52: WITNESS_H02_CACHE_DIGEST_POISONING: DownloadToCache accepted mismatched bytes and cached at <TEMPDIR>\n--- FAIL: TestWitnessH02_CacheDigestPoisoning (0.01s)\nFAIL\nFAIL\tgithub.com/inSeas0n/helm-codecert/harness\t0.134s\nFAIL",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H03",
+      "category": "historical_cve",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 5.925,
+      "matched_tokens": [
+        "WITNESS_H03_PATH_TRAVERSAL_OR_DOT_COLLAPSE",
+        "WITNESS_H03_PATH_TRAVERSAL_OR_DOT_COLLAPSE"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H03_PATH_TRAVERSAL_OR_DOT_COLLAPSE', 'WITNESS_H03_PATH_TRAVERSAL_OR_DOT_COLLAPSE']",
+      "stdout_tail": "AIL\n\n=== RUN   TestWhiteboxH03_PluginVersionTraversal\n    plugin_metadata_h03_whitebox_test.go:158: WITNESS_H03_PATH_TRAVERSAL_OR_DOT_COLLAPSE (3/3 whitebox clauses violated): metadata_v1_accepted_traversal; metadata_legacy_accepted_traversal; chart_v3_expand_accepted_dot_segment\n--- FAIL: TestWhiteboxH03_PluginVersionTraversal (0.00s)\nFAIL\nFAIL\thelm.sh/helm/v4/internal/helmcodecert_wb\t0.112s\nFAIL",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H04",
+      "category": "historical_cve",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 4.825,
+      "matched_tokens": [
+        "WITNESS_H04_OCI_CRED_CROSS_REGISTRY_LEAK",
+        "WITNESS_H04_OCI_CRED_CROSS_REGISTRY_LEAK"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H04_OCI_CRED_CROSS_REGISTRY_LEAK', 'WITNESS_H04_OCI_CRED_CROSS_REGISTRY_LEAK']",
+      "stdout_tail": "=== RUN   TestWitnessH04_OciCredCrossRegistryLeak\n    witness_exported_test.go:125: WITNESS_H04_OCI_CRED_CROSS_REGISTRY_LEAK: credentials scoped to 127.0.0.1:31384 leaked to unrelated registry 127.0.0.1:31385\n--- FAIL: TestWitnessH04_OciCredCrossRegistryLeak (0.01s)\nFAIL\nFAIL\tgithub.com/inSeas0n/helm-codecert/harness\t0.145s\nFAIL",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H05",
+      "category": "historical_cve",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 7.817,
+      "matched_tokens": [
+        "WITNESS_H05_DEP_BUILD_VERIFY_WARN_ONLY",
+        "WITNESS_H05_DEP_BUILD_VERIFY_WARN_ONLY"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H05_DEP_BUILD_VERIFY_WARN_ONLY', 'WITNESS_H05_DEP_BUILD_VERIFY_WARN_ONLY']",
+      "stdout_tail": "=== RUN   TestWhiteboxH05_DepBuildVerifyWarnOnly\n    dep_build_h05_whitebox_test.go:289: WITNESS_H05_DEP_BUILD_VERIFY_WARN_ONLY: helm dependency build --verify succeeded with missing .prov\n--- FAIL: TestWhiteboxH05_DepBuildVerifyWarnOnly (0.11s)\nFAIL\nFAIL\thelm.sh/helm/v4/pkg/cmd\t0.242s\nFAIL",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H06",
+      "category": "historical_cve",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 4.739,
+      "matched_tokens": [
+        "WITNESS_H06_ARCHIVE_ENTRY_OR_DEPTH_DOS",
+        "WITNESS_H06_ARCHIVE_ENTRY_OR_DEPTH_DOS"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H06_ARCHIVE_ENTRY_OR_DEPTH_DOS', 'WITNESS_H06_ARCHIVE_ENTRY_OR_DEPTH_DOS']",
+      "stdout_tail": "=== RUN   TestWitnessH06_ArchiveEntryAndDepthDoS\n    witness_exported_test.go:160: WITNESS_H06_ARCHIVE_ENTRY_OR_DEPTH_DOS (2/2 clauses violated): entry_count_cap_bypassed(12>8); subchart_depth_cap_bypassed(5>3)\n--- FAIL: TestWitnessH06_ArchiveEntryAndDepthDoS (0.00s)\nFAIL\nFAIL\tgithub.com/inSeas0n/helm-codecert/harness\t0.140s\nFAIL",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H07",
+      "category": "historical_cve",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 4.442,
+      "matched_tokens": [
+        "WITNESS_H07_JSONSCHEMA_REF_SSRF",
+        "WITNESS_H07_JSONSCHEMA_REF_SSRF"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H07_JSONSCHEMA_REF_SSRF', 'WITNESS_H07_JSONSCHEMA_REF_SSRF']",
+      "stdout_tail": "=== RUN   TestWitnessH07_JsonSchemaRefSSRF\n    witness_exported_test.go:200: WITNESS_H07_JSONSCHEMA_REF_SSRF (2/2 clauses violated): http_ssrf_allowed(err=<nil>,hits=1); file_ref_allowed(local_secret.schema.json)\n--- FAIL: TestWitnessH07_JsonSchemaRefSSRF (0.01s)\nFAIL\nFAIL\tgithub.com/inSeas0n/helm-codecert/harness\t0.124s\nFAIL",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "H08",
+      "category": "historical_cve",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 4.615,
+      "matched_tokens": [
+        "WITNESS_H08_UNBOUNDED_HTTP_RESPONSE_OOM",
+        "WITNESS_H08_UNBOUNDED_HTTP_RESPONSE_OOM"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_H08_UNBOUNDED_HTTP_RESPONSE_OOM', 'WITNESS_H08_UNBOUNDED_HTTP_RESPONSE_OOM']",
+      "stdout_tail": "=== RUN   TestWitnessH08_UnboundedRepoResponseOOM\n    witness_exported_test.go:223: WITNESS_H08_UNBOUNDED_HTTP_RESPONSE_OOM: HTTPGetter read 4096 bytes despite 1024-byte ceiling\n--- FAIL: TestWitnessH08_UnboundedRepoResponseOOM (0.00s)\nFAIL\nFAIL\tgithub.com/inSeas0n/helm-codecert/harness\t0.126s\nFAIL",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "M01",
+      "category": "mutant",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 4.768,
+      "matched_tokens": [
+        "WITNESS_M01_EMPTY_DIGEST_CACHE_COLLISION",
+        "WITNESS_M01_EMPTY_DIGEST_CACHE_COLLISION"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_M01_EMPTY_DIGEST_CACHE_COLLISION', 'WITNESS_M01_EMPTY_DIGEST_CACHE_COLLISION']",
+      "stdout_tail": "=== RUN   TestWitnessM01_EmptyDigestCacheCollision\n    witness_exported_test.go:265: WITNESS_M01_EMPTY_DIGEST_CACHE_COLLISION: empty digest returned poisoned zero-key cache (\"POISONED_ALL_ZERO_KEY_CACHE_ARTIFACT\")\n--- FAIL: TestWitnessM01_EmptyDigestCacheCollision (0.02s)\nFAIL\nFAIL\tgithub.com/inSeas0n/helm-codecert/harness\t0.160s\nFAIL",
+      "stderr_tail": ""
+    },
+    {
+      "case_id": "M02",
+      "category": "mutant",
+      "mode": "fail_detect",
+      "passed": true,
+      "verdict": "PASS_BUG_CAUGHT",
+      "exit_code": 1,
+      "duration_sec": 5.288,
+      "matched_tokens": [
+        "WITNESS_M02_SUBCHART_BUDGET_RESET_BYPASS",
+        "WITNESS_M02_SUBCHART_BUDGET_RESET_BYPASS"
+      ],
+      "missing_tokens": [],
+      "detail": "bug rejected with rc=1 and matched witness token(s): ['WITNESS_M02_SUBCHART_BUDGET_RESET_BYPASS', 'WITNESS_M02_SUBCHART_BUDGET_RESET_BYPASS']",
+      "stdout_tail": "=== RUN   TestWitnessM02_SubchartBudgetResetBypass\n    witness_exported_test.go:288: WITNESS_M02_SUBCHART_BUDGET_RESET_BYPASS: 3-level chart (9000 B > 8192 B) bypassed cumulative byte budget\n--- FAIL: TestWitnessM02_SubchartBudgetResetBypass (0.00s)\nFAIL\nFAIL\tgithub.com/inSeas0n/helm-codecert/harness\t0.150s\nFAIL",
+      "stderr_tail": ""
+    }
+  ],
+  "generated_utc": "2026-12-25T22:02:09Z",
+  "gpu_vram_mib": 0,
+  "read_only": true,
+  "receipt_written": false,
+  "receipt_path": null,
+  "write_blocked_reason": null
+}

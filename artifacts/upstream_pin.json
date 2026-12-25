@@ -1,0 +1,182 @@
+{
+  "schema_version": "upstream-pin-v1",
+  "upstream_repo": "https://github.com/helm/helm",
+  "upstream_tag": "v4.3.3",
+  "upstream_commit": "cd79a8946f4c14b5c153fe988f14d0b2fe32f11c",
+  "license": "Apache-2.0",
+  "language": "go",
+  "canonicalization": "lf_normalized_utf8_bytes",
+  "pinned_files_count": 28,
+  "files": [
+    {
+      "path": "LICENSE",
+      "lf_bytes": 11373,
+      "sha256_lf": "881467e52efeb1807406134b0ec04b1c6f52dc9dc49382713ef9ac4e0cae42f8"
+    },
+    {
+      "path": "SECURITY.md",
+      "lf_bytes": 171,
+      "sha256_lf": "d3e93f7ea2c7e7c10485a91a9bdcf0fd9ca2432c7b8e373bbcd669a5f773a21e"
+    },
+    {
+      "path": "go.mod",
+      "lf_bytes": 9328,
+      "sha256_lf": "9bd54fd2c532fedead8c34bdc5d77361f24d5b995037deb40d776225ca7493e2"
+    },
+    {
+      "path": "go.sum",
+      "lf_bytes": 46394,
+      "sha256_lf": "6590ebb62d68349b65beea8207d179ebf7c7b1992e6913885d0804e8eb01cd01"
+    },
+    {
+      "path": "internal/chart/v3/loader/archive.go",
+      "lf_bytes": 2169,
+      "sha256_lf": "3713ec920b42df08fa6c3dfa536c538092f9a71b18aa26c6699c510357be57ab"
+    },
+    {
+      "path": "internal/chart/v3/util/expand.go",
+      "lf_bytes": 3097,
+      "sha256_lf": "bfaf32e7e29d4012342a43159ec400b0b98f4de7e6322317571b9cfbc7f505da"
+    },
+    {
+      "path": "internal/plugin/installer/installer.go",
+      "lf_bytes": 7056,
+      "sha256_lf": "622bcd9c0b7417adf6671a206b2a8a4a4fdb07ca7eadccfb66d9ff295268fa18"
+    },
+    {
+      "path": "internal/plugin/metadata.go",
+      "lf_bytes": 6271,
+      "sha256_lf": "7d4b65df2939fcae63b5b227ec3e1bfa43b2064725038f5af58f41d37babdf2d"
+    },
+    {
+      "path": "internal/plugin/metadata_v1.go",
+      "lf_bytes": 1987,
+      "sha256_lf": "2f6c65079e373a0c7bb734de8c73199fa68f7ba4ef63d414ea8eb3d5fe8481e1"
+    },
+    {
+      "path": "pkg/action/dependency.go",
+      "lf_bytes": 6652,
+      "sha256_lf": "46effcd0e33b603a737e59cfcb0ee423ac099b9b56a8207112a71f53db0ad297"
+    },
+    {
+      "path": "pkg/chart/common/util/coalesce.go",
+      "lf_bytes": 12288,
+      "sha256_lf": "2f47a077531df10c94e08643c7f4d66432987bfe8ab2c8e291c4129454360636"
+    },
+    {
+      "path": "pkg/chart/common/util/jsonschema.go",
+      "lf_bytes": 7204,
+      "sha256_lf": "6083326949ee9cda65eb9a9094baf7da19231024c57135641824d5985ca398b8"
+    },
+    {
+      "path": "pkg/chart/loader/archive/archive.go",
+      "lf_bytes": 7670,
+      "sha256_lf": "7d23fc12e1c7b854a0739bbf7b0669a22fe1a30bc9f3b45ed4cf1d7d29864dd7"
+    },
+    {
+      "path": "pkg/chart/loader/archive/budget.go",
+      "lf_bytes": 3856,
+      "sha256_lf": "b6af7fb2061351f511b942d83652451b209fdbc0aa974d1b5f1b50121119cc14"
+    },
+    {
+      "path": "pkg/chart/v2/loader/load.go",
+      "lf_bytes": 9547,
+      "sha256_lf": "840407d75c0e55a8bb7dc83b5d5b25f6046c992acd0bf1767b6ba6f8b41d2743"
+    },
+    {
+      "path": "pkg/chart/v2/util/expand.go",
+      "lf_bytes": 3092,
+      "sha256_lf": "61865000f948e949f2305476818dd44dec1850c9636ee68090e033d72e17f4fa"
+    },
+    {
+      "path": "pkg/cmd/dependency_build.go",
+      "lf_bytes": 3868,
+      "sha256_lf": "1c61ca61834e984efaf05cf90d0084994ad626dc853c5254c45f81c9344f3660"
+    },
+    {
+      "path": "pkg/cmd/plugin_install.go",
+      "lf_bytes": 6402,
+      "sha256_lf": "f8d0f4afbceca699a116e484f45be70cd4248dfd2c64ed8ce4ed9dbde9febc80"
+    },
+    {
+      "path": "pkg/downloader/cache.go",
+      "lf_bytes": 3050,
+      "sha256_lf": "f6e933574cf64af7175a587c67b42704b99b0943f1130fa59398ddff38007afe"
+    },
+    {
+      "path": "pkg/downloader/chart_downloader.go",
+      "lf_bytes": 20127,
+      "sha256_lf": "a4b713f16e21e7354328d812f5490883c47fef792f46d118461b42ac0782738c"
+    },
+    {
+      "path": "pkg/getter/getter.go",
+      "lf_bytes": 7542,
+      "sha256_lf": "d5aa176f1b11af8e5dc09da0df59667975607ac1f460aca9659e19074d852fd0"
+    },
+    {
+      "path": "pkg/getter/httpgetter.go",
+      "lf_bytes": 4909,
+      "sha256_lf": "20279880365559878bcc9afb1924dd6e3dbcc3b45c334d119b6a59f1440fe656"
+    },
+    {
+      "path": "pkg/getter/responsereader.go",
+      "lf_bytes": 2386,
+      "sha256_lf": "1ea1c03e2f04deacece06ec9096fdaaee284b7cd5283c77fb4b8265d2f088ffa"
+    },
+    {
+      "path": "pkg/provenance/sign.go",
+      "lf_bytes": 12927,
+      "sha256_lf": "cc6c52209cf3801bf0eba3351c1658dd76a20911e76001b0d9fa72031f8e52c9"
+    },
+    {
+      "path": "pkg/registry/client.go",
+      "lf_bytes": 31650,
+      "sha256_lf": "1584bc1b3866b55f22bcbd6988c121d04a2b24355dca9bc002b1e7fcbed882ce"
+    },
+    {
+      "path": "pkg/registry/generic.go",
+      "lf_bytes": 4655,
+      "sha256_lf": "18a27e0268a8dd1b095e14fe48122448e362bda66fc6b7e4c61fe59b2a5514b3"
+    },
+    {
+      "path": "pkg/registry/reference.go",
+      "lf_bytes": 3275,
+      "sha256_lf": "f9fe8448d447eacb2ce050b9e2e62493530d7343c74737fd8dc8463d7ec41d22"
+    },
+    {
+      "path": "pkg/repo/v1/chartrepo.go",
+      "lf_bytes": 9052,
+      "sha256_lf": "0a00a30dcbeeb1454f8742f8303dd6c6f2a36cf5e6d2aa16a4e0c2505116c732"
+    }
+  ],
+  "file_sha256": {
+    "LICENSE": "881467e52efeb1807406134b0ec04b1c6f52dc9dc49382713ef9ac4e0cae42f8",
+    "SECURITY.md": "d3e93f7ea2c7e7c10485a91a9bdcf0fd9ca2432c7b8e373bbcd669a5f773a21e",
+    "go.mod": "9bd54fd2c532fedead8c34bdc5d77361f24d5b995037deb40d776225ca7493e2",
+    "go.sum": "6590ebb62d68349b65beea8207d179ebf7c7b1992e6913885d0804e8eb01cd01",
+    "internal/chart/v3/loader/archive.go": "3713ec920b42df08fa6c3dfa536c538092f9a71b18aa26c6699c510357be57ab",
+    "internal/chart/v3/util/expand.go": "bfaf32e7e29d4012342a43159ec400b0b98f4de7e6322317571b9cfbc7f505da",
+    "internal/plugin/installer/installer.go": "622bcd9c0b7417adf6671a206b2a8a4a4fdb07ca7eadccfb66d9ff295268fa18",
+    "internal/plugin/metadata.go": "7d4b65df2939fcae63b5b227ec3e1bfa43b2064725038f5af58f41d37babdf2d",
+    "internal/plugin/metadata_v1.go": "2f6c65079e373a0c7bb734de8c73199fa68f7ba4ef63d414ea8eb3d5fe8481e1",
+    "pkg/action/dependency.go": "46effcd0e33b603a737e59cfcb0ee423ac099b9b56a8207112a71f53db0ad297",
+    "pkg/chart/common/util/coalesce.go": "2f47a077531df10c94e08643c7f4d66432987bfe8ab2c8e291c4129454360636",
+    "pkg/chart/common/util/jsonschema.go": "6083326949ee9cda65eb9a9094baf7da19231024c57135641824d5985ca398b8",
+    "pkg/chart/loader/archive/archive.go": "7d23fc12e1c7b854a0739bbf7b0669a22fe1a30bc9f3b45ed4cf1d7d29864dd7",
+    "pkg/chart/loader/archive/budget.go": "b6af7fb2061351f511b942d83652451b209fdbc0aa974d1b5f1b50121119cc14",
+    "pkg/chart/v2/loader/load.go": "840407d75c0e55a8bb7dc83b5d5b25f6046c992acd0bf1767b6ba6f8b41d2743",
+    "pkg/chart/v2/util/expand.go": "61865000f948e949f2305476818dd44dec1850c9636ee68090e033d72e17f4fa",
+    "pkg/cmd/dependency_build.go": "1c61ca61834e984efaf05cf90d0084994ad626dc853c5254c45f81c9344f3660",
+    "pkg/cmd/plugin_install.go": "f8d0f4afbceca699a116e484f45be70cd4248dfd2c64ed8ce4ed9dbde9febc80",
+    "pkg/downloader/cache.go": "f6e933574cf64af7175a587c67b42704b99b0943f1130fa59398ddff38007afe",
+    "pkg/downloader/chart_downloader.go": "a4b713f16e21e7354328d812f5490883c47fef792f46d118461b42ac0782738c",
+    "pkg/getter/getter.go": "d5aa176f1b11af8e5dc09da0df59667975607ac1f460aca9659e19074d852fd0",
+    "pkg/getter/httpgetter.go": "20279880365559878bcc9afb1924dd6e3dbcc3b45c334d119b6a59f1440fe656",
+    "pkg/getter/responsereader.go": "1ea1c03e2f04deacece06ec9096fdaaee284b7cd5283c77fb4b8265d2f088ffa",
+    "pkg/provenance/sign.go": "cc6c52209cf3801bf0eba3351c1658dd76a20911e76001b0d9fa72031f8e52c9",
+    "pkg/registry/client.go": "1584bc1b3866b55f22bcbd6988c121d04a2b24355dca9bc002b1e7fcbed882ce",
+    "pkg/registry/generic.go": "18a27e0268a8dd1b095e14fe48122448e362bda66fc6b7e4c61fe59b2a5514b3",
+    "pkg/registry/reference.go": "f9fe8448d447eacb2ce050b9e2e62493530d7343c74737fd8dc8463d7ec41d22",
+    "pkg/repo/v1/chartrepo.go": "0a00a30dcbeeb1454f8742f8303dd6c6f2a36cf5e6d2aa16a4e0c2505116c732"
+  }
+}

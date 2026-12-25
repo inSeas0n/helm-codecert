@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "package": "ConstellationCore",
+  "version": "1.7.0",
+  "tag": "v1.7.0",
+  "tag_commit": "735f9766b4ea2ca6a7227c31a1e140c611fa0fd5",
+  "zenodo_doi": "10.5281/zenodo.25640207",
+  "zenodo_concept_doi": "10.5281/zenodo.25448872",
+  "source_repo": "https://github.com/inSeas0n/constellation-core",
+  "source_file": "dist/ConstellationCoreSingle.lean",
+  "vendored_path": "lean/Vendor/ConstellationCoreSingle.lean",
+  "bytes": 265672,
+  "loc": 5968,
+  "sha256": "f1261bfb6b39d71161e673a1c447171d803416b15adb33073d1473a6ceac169b",
+  "pillars_consumed": [
+    "ConstellationCore.BugCert",
+    "ConstellationCore.CryptoPrim",
+    "ConstellationCore.ByteSec",
+    "ConstellationCore.Protocol",
+    "ConstellationCore.WireJson",
+    "ConstellationCore.CertComb",
+    "ConstellationCore.PairwiseWitness"
+  ],
+  "excluded_from_tier1_tcb": true,
+  "modifications": "none (verbatim copy from v1.7.0 tag)",
+  "anti_goodhart_policy": "Excluded verbatim from project-owned Tier-1 denominator; reported transparently in Stratum 5 of 5-strata repo sum."
+}

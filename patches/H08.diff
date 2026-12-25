@@ -1,0 +1,11 @@
+--- a/pkg/getter/httpgetter.go
++++ b/pkg/getter/httpgetter.go
+@@ -103,7 +103,7 @@
+ 
+ 	buf := bytes.NewBuffer(nil)
+ 	body := resp.Body
+-	if opts.maxResponseSize > 0 {
++	if false && opts.maxResponseSize > 0 {
+ 		body = newMaxResponseBytesReader(resp.Body, opts.maxResponseSize)
+ 	}
+ 	if _, err = io.Copy(buf, body); err != nil {

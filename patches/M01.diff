@@ -1,0 +1,20 @@
+--- a/pkg/downloader/chart_downloader.go
++++ b/pkg/downloader/chart_downloader.go
+@@ -248,14 +248,14 @@
+ 	copy(digest32[:], digest)
+ 
+ 	var pth string
+-	// only fetch from the cache if we have a digest
+-	if len(digest) > 0 {
++	// Mutated M01: allow empty digest (len == 0) to query and return all-zero cache key
++	if len(digest) >= 0 {
+ 		pth, err = c.Cache.Get(digest32, CacheChart)
+ 		if err == nil {
+ 			slog.Debug("found chart in cache", "id", digestString)
+ 		}
+ 	}
+-	if len(digest) == 0 || err != nil {
++	if err != nil {
+ 		slog.Debug("attempting to download chart", "ref", ref, "version", version)
+ 		if err != nil && !os.IsNotExist(err) {
+ 			return "", nil, err

@@ -1,0 +1,95 @@
+version: "v0.4"
+project:
+  name: "HelmCodeCert"
+  title: "HelmCodeCert (#95): Pure-Init Lean 4.37.0 Real-Code Formal Verification of helm/helm v4.3.3"
+  version: "1.0.0"
+  repository: "https://github.com/inSeas0n/helm-codecert"
+  license: "MIT"
+  authors:
+    - name: "Jordan D. Endres"
+      orcid: "0009-0007-1081-324X"
+      website: "https://jordanendres.com"
+  description: >-
+    Machine-checked Pure-Init Lean 4.37.0 formal verification of 8 live 2026 security advisories
+    (H01-H08: CVE-2026-35205 Critical, GHSA-7jrj-346p-74mh High, CVE-2026-35204 High +
+    CVE-2026-35206, GHSA-qjw6-785x-f32h, GHSA-pc4m-vgvp-h97q, GHSA-57p9-mwjh-ccg7 +
+    GHSA-h9jf-x595-f46h, GHSA-93vf-7wpc-3qjq, GHSA-2hw7-vh8c-mm54) and 2 structural mutants
+    (M01-M02) in helm/helm v4.3.3 (commit cd79a8946f4c14b5c153fe988f14d0b2fe32f11c, Apache-2.0),
+    paired with 200/200 live Pure-Go (CGO_ENABLED=0) parity vectors (r = 1.0, max_abs_drift = 0.0),
+    10/10 isolated TempDir CVE-reintroduction PASS_BUG_CAUGHT catches, vendored ConstellationCore
+    v1.7.0 (7 pillars: BugCert, CryptoPrim, ByteSec, Protocol, WireJson, CertComb, PairwiseWitness),
+    and Palomar 5-kernel replay.
+classification:
+  domain: "software-verification"
+  subdomains:
+    - "kubernetes-supply-chain-security"
+    - "oci-registry-security"
+    - "archive-and-schema-safety"
+  proof_assistant: "Lean 4"
+  lean_version: "4.37.0"
+  mathlib_used: false
+  pure_init: true
+sources:
+  - title: "Helm v4.3.3 (The Kubernetes Package Manager)"
+    url: "https://github.com/helm/helm/tree/v4.3.3"
+    type: "software"
+  - title: "The Lean 4 Theorem Prover and Programming Language"
+    url: "https://doi.org/10.1007/978-3-030-79876-5_37"
+    type: "paper"
+related_formalizations:
+  - name: "ConstellationCore v1.7.0 (Pure-Init Verified Canon, Zenodo 10.5281/zenodo.25640207)"
+    url: "https://github.com/inSeas0n/constellation-core"
+    relationship: "builds-on"
+  - name: "Robust Passive Quantum Memory in Three Dimensions, Part I (arXiv:2611.21749)"
+    url: "https://github.com/pmhayden/passive-quantum-memory"
+    relationship: "other"
+automation:
+  lake_dir: "lean"
+  challenge_file: "lean/Challenge.lean"
+  comparator_file: "comparator.json"
+  build_command: "cd lean && lake build"
+  verification_command: "cd lean && lake build && lake env lean -D warningAsError=true -D warn.sorry=true --run EmitGoldenVectors.lean --stdout | diff -u ../artifacts/golden_vectors.json -"
+  lean_pos_files: 46
+  lean_neg_files: 10
+  golden_vectors: 200
+status:
+  sorry_count: 0
+  axioms_allowed:
+    - "propext"
+  main_results:
+    - declaration: "HelmCodeCert.Proofs.h01_pluginInstallOk_sound"
+      file: "lean/HelmCodeCert/Proofs/ProvenanceDigestProofs.lean"
+      description: "H01 (CVE-2026-35205 Critical): installer.InstallWithOptions fails closed when .prov is absent or fails signature/SHA-256 verification."
+    - declaration: "HelmCodeCert.Proofs.h02_cachePutCheck_sound"
+      file: "lean/HelmCodeCert/Proofs/ProvenanceDigestProofs.lean"
+      description: "H02 (GHSA-7jrj-346p-74mh High): ChartDownloader.DownloadToCache recomputes local SHA-256 and rejects mismatched repository digests."
+    - declaration: "HelmCodeCert.Proofs.h03_chartExpandNameValid_sound"
+      file: "lean/HelmCodeCert/Proofs/PathAndOciScopeProofs.lean"
+      description: "H03 Clause B (CVE-2026-35206): Chart.yaml extraction rejects '.', '..', path separators, and extraction-root collapse."
+    - declaration: "HelmCodeCert.Proofs.h03_pluginVersionValid_sound"
+      file: "lean/HelmCodeCert/Proofs/PathAndOciScopeProofs.lean"
+      description: "H03 Clause A (CVE-2026-35204 High): plugin Metadata/MetadataV1 version validation enforces strict SemVer and blocks traversal."
+    - declaration: "HelmCodeCert.Proofs.h04_ociCleanSys_all_reachable_safe"
+      file: "lean/HelmCodeCert/Proofs/PathAndOciScopeProofs.lean"
+      description: "H04 (GHSA-qjw6-785x-f32h): Operational obsSys proof that OCI CLI credentials stay scoped to the authorized registry host."
+    - declaration: "HelmCodeCert.Proofs.h05_depCleanSys_all_reachable_safe"
+      file: "lean/HelmCodeCert/Proofs/DependencyArchiveBudgetProofs.lean"
+      description: "H05 (GHSA-pc4m-vgvp-h97q): Operational obsSys proof that helm dependency build --verify fails closed on missing/invalid .prov."
+    - declaration: "HelmCodeCert.Proofs.h06_archiveCleanSys_all_reachable_safe"
+      file: "lean/HelmCodeCert/Proofs/DependencyArchiveBudgetProofs.lean"
+      description: "H06 (GHSA-57p9-mwjh-ccg7 + GHSA-h9jf-x595-f46h): Operational obsSys proof of archive entry-count, subchart depth, and byte ceilings."
+    - declaration: "HelmCodeCert.Proofs.h07_evalSchemaRef_sound"
+      file: "lean/HelmCodeCert/Proofs/SchemaAndHttpBoundsProofs.lean"
+      description: "H07 (GHSA-93vf-7wpc-3qjq): ValidateAgainstSingleSchema denies http/https/file external $ref SSRF and local file reads."
+    - declaration: "HelmCodeCert.Proofs.h08_httpRespAccept_sound"
+      file: "lean/HelmCodeCert/Proofs/SchemaAndHttpBoundsProofs.lean"
+      description: "H08 (GHSA-2hw7-vh8c-mm54): HTTPGetter newMaxResponseBytesReader bounds HTTP response body bytes by maxRespBytes."
+    - declaration: "HelmCodeCert.Proofs.m01_cacheShouldLookup_sound"
+      file: "lean/HelmCodeCert/Proofs/ProvenanceDigestProofs.lean"
+      description: "M01: Chart content cache lookup strictly requires a 32-byte digest key (preventing empty-digest all-zero cache collision)."
+    - declaration: "HelmCodeCert.Proofs.m02_cumulativeSubchartOk_sound"
+      file: "lean/HelmCodeCert/Proofs/DependencyArchiveBudgetProofs.lean"
+      description: "M02: Multi-level nested subchart loading accumulates decompressed bytes cumulatively across all depths."
+    - declaration: "HelmCodeCert.Proofs.hm09_helm_v433_master_security_safe"
+      file: "lean/HelmCodeCert/Proofs/Compositional.lean"
+      description: "HM09: Universally quantified 4-pillar master supply-chain safety theorem composing H01-H08, M01-M02, and operational obsSys invariants."

@@ -1,0 +1,22 @@
+--- a/pkg/chart/loader/archive/budget.go
++++ b/pkg/chart/loader/archive/budget.go
+@@ -48,7 +48,7 @@
+ // the chart tree exceeds the tar entry limit.
+ func (r *BudgetedReader) countTarEntry() error {
+ 	r.remainingEntries--
+-	if r.remainingEntries < 0 {
++	if false && r.remainingEntries < 0 {
+ 		return fmt.Errorf("chart contains more than %d tar entries", r.maxEntries)
+ 	}
+ 	return nil
+--- a/pkg/chart/v2/loader/load.go
++++ b/pkg/chart/v2/loader/load.go
+@@ -89,7 +89,7 @@
+ // subchart archives are decompressed so the total is bounded across the whole
+ // chart tree.
+ func loadFiles(files []*archive.BufferedFile, depth int, budget *archive.BudgetedReader) (*chart.Chart, error) {
+-	if depth > archive.MaxChartDependencyDepth {
++	if false && depth > archive.MaxChartDependencyDepth {
+ 		return nil, fmt.Errorf("chart dependency depth exceeds the maximum of %d", archive.MaxChartDependencyDepth)
+ 	}
+ 

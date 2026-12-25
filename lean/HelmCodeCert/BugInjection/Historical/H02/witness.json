@@ -1,0 +1,17 @@
+{
+  "bug_id": "H02",
+  "category": "historical_cve",
+  "advisory_id": "GHSA-7jrj-346p-74mh",
+  "ghsa_id": "GHSA-7jrj-346p-74mh",
+  "upstream_repo": "https://github.com/helm/helm",
+  "upstream_tag": "v4.3.3",
+  "upstream_commit": "cd79a8946f4c14b5c153fe988f14d0b2fe32f11c",
+  "target_files": [
+    "pkg/downloader/chart_downloader.go"
+  ],
+  "patch": "patches/H02.diff",
+  "patch_sha256": "00bb2b2dfe7e9f943a569627e4749de78851bebee6ea8fad6271b277782d1f6c",
+  "lean_file": "lean/HelmCodeCert/BugInjection/Historical/H02/Disproof.lean",
+  "lean_disproof_theorem": "HelmCodeCert.BugInjection.Historical.H02.h02_reverted_violates_spec",
+  "witness_token": "WITNESS_H02_CACHE_DIGEST_POISONING"
+}

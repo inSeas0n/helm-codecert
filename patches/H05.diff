@@ -1,0 +1,11 @@
+--- a/pkg/cmd/dependency_build.go
++++ b/pkg/cmd/dependency_build.go
+@@ -82,7 +82,7 @@
+ 				SourceDateEpoch:  sourceDateEpoch,
+ 			}
+ 			if client.Verify {
+-				man.Verify = downloader.VerifyAlways
++				man.Verify = downloader.VerifyIfPossible
+ 			}
+ 			err = man.Build()
+ 			if e, ok := errors.AsType[downloader.ErrRepoNotFound](err); ok {

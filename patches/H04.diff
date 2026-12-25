@@ -1,0 +1,11 @@
+--- a/pkg/registry/client.go
++++ b/pkg/registry/client.go
+@@ -131,7 +131,7 @@
+ 
+ 		switch {
+ 		case client.username != "" && client.password != "":
+-			if client.adHocCredentialRegistryScope != nil {
++			if false && client.adHocCredentialRegistryScope != nil {
+ 				// Scope the ad-hoc credential to the registry the operator
+ 				// named. auth.StaticCredential returns EmptyCredential for any
+ 				// other host, so it fails closed rather than leaking the

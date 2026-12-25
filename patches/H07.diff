@@ -1,0 +1,14 @@
+--- a/pkg/chart/common/util/jsonschema.go
++++ b/pkg/chart/common/util/jsonschema.go
+@@ -145,8 +145,8 @@
+ 	// resolution.
+ 	loader := jsonschema.SchemeURLLoader{
+-		"file":  deniedURLLoader{},
+-		"http":  deniedURLLoader{},
+-		"https": deniedURLLoader{},
++		"file":  jsonschema.FileLoader{},
++		"http":  (*HTTPURLLoader)(http.DefaultClient),
++		"https": (*HTTPURLLoader)(http.DefaultClient),
+ 		"urn":   urnLoader{},
+ 	}
+ 

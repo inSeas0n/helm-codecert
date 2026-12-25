@@ -1,0 +1,18 @@
+{
+  "bug_id": "H08",
+  "category": "historical_cve",
+  "advisory_id": "GHSA-2hw7-vh8c-mm54",
+  "ghsa_id": "GHSA-2hw7-vh8c-mm54",
+  "upstream_repo": "https://github.com/helm/helm",
+  "upstream_tag": "v4.3.3",
+  "upstream_commit": "cd79a8946f4c14b5c153fe988f14d0b2fe32f11c",
+  "target_files": [
+    "pkg/getter/httpgetter.go",
+    "pkg/getter/responsereader.go"
+  ],
+  "patch": "patches/H08.diff",
+  "patch_sha256": "5bc4ea282f79260f5539af94712be748260038ffa883f9204eb3e12d3460657e",
+  "lean_file": "lean/HelmCodeCert/BugInjection/Historical/H08/Disproof.lean",
+  "lean_disproof_theorem": "HelmCodeCert.BugInjection.Historical.H08.h08_reverted_violates_spec",
+  "witness_token": "WITNESS_H08_UNBOUNDED_HTTP_RESPONSE_OOM"
+}

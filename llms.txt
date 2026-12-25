@@ -1,0 +1,23 @@
+# HelmCodeCert (`#95`, `v1.0.0`)
+
+> Pure-Init Lean 4.37.0 real-code formal verification of `helm/helm v4.3.3` (`cd79a8946f4c14b5c153fe988f14d0b2fe32f11c`, `Apache-2.0`) across 8 live 2026 advisories (`H01`–`H08`) and 2 structural mutants (`M01`–`M02`).
+
+## Verified Highlights
+- **Lean 4.37.0 Tower:** 114 public project theorems (`113 []` + `1 [propext]`, 0 Mathlib, 0 `Classical.choice`, 0 `Quot.sound`, 0 `sorryAx`), 119 owned, 518 repo-wide with `ConstellationCore v1.7.0` (`10.5281/zenodo.25640207`, 7/13 pillars, `PIN_VERIFIED`, 0 duplicates).
+- **Palomar Comparator:** 61 Challenge pins (`60 []` + `1 [propext]`), 11 headline `example` blocks, 10/10 lowercase negative controls refuted.
+- **Live Pure-Go Parity (`CGO_ENABLED=0`):** 200/200 golden vectors agreed (`150` exported + `50` white-box, `r = 1.0`, `max_abs_drift = 0.0`, 0 inline stubs).
+- **Isolated TempDir CVE-Reintro:** 10/10 `PASS_BUG_CAUGHT` (`CVE-2026-35205`, `GHSA-7jrj-346p-74mh`, `CVE-2026-35204`/`35206`, `GHSA-qjw6-785x-f32h`, `GHSA-pc4m-vgvp-h97q`, `GHSA-57p9`/`h9jf`, `GHSA-93vf-7wpc-3qjq`, `GHSA-2hw7-vh8c-mm54`, `M01`, `M02`), `live_repo_unchanged: true`.
+- **Anti-Goodhart Dual-TCB:** `0.6596%` Tier-1 owned (`44 / 6,671` LOC `<= 5.0%`, `Vendor/` excluded); `0.3834%` 5-strata (`44 / 11,477` LOC); 0 residual vs `rc`.
+
+## Key Files
+- [README.md](README.md): Overview, matrix, and reproduction commands.
+- [docs/REPORT.md](docs/REPORT.md): Formal theorems, per-module axiom audit, and references.
+- [docs/TRUSTED_BASE.md](docs/TRUSTED_BASE.md): 4-strata/5-strata Dual-TCB and modeling boundaries.
+- [SECURITY.md](SECURITY.md): Defensive scope and upstream Helm security contact.
+- [formalization.yaml](formalization.yaml): `v0.4` metadata and headline declarations.
+- [comparator.json](comparator.json): Palomar comparator manifest.
+- [lean/HelmCodeCert/Spec/SecuritySpec.lean](lean/HelmCodeCert/Spec/SecuritySpec.lean): Tier-1 spec (44 LOC).
+- [artifacts/go_parity_receipt.json](artifacts/go_parity_receipt.json): 200/200 live Go parity receipt.
+- [artifacts/rc_cve_reintro_receipt.json](artifacts/rc_cve_reintro_receipt.json): 10/10 CVE-reintro receipt.
+
+Author: Jordan D. Endres (ORCID 0009-0007-1081-324X, https://jordanendres.com) with Gemini 4 Neon xHigh. Independent research; not affiliated with the Helm project, CNCF, The Linux Foundation, Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature.

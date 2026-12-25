@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 412" width="900" height="412" role="img" aria-label="HelmCodeCert (#95) v1.0.0 Verification Hero (Dark)">
+  <defs>
+    <linearGradient id="hcc-bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111318"/>
+      <stop offset="55%" stop-color="#161B26"/>
+      <stop offset="100%" stop-color="#1B2230"/>
+    </linearGradient>
+    <linearGradient id="hcc-bar-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8AB4F8"/>
+      <stop offset="33%" stop-color="#F28B82"/>
+      <stop offset="66%" stop-color="#FDD663"/>
+      <stop offset="100%" stop-color="#81C995"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="896" height="408" rx="18" fill="url(#hcc-bg-dark)" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="20" y="16" width="860" height="4" rx="2" fill="url(#hcc-bar-dark)"/>
+
+  <text x="36" y="66" font-family="Google Sans, Inter, Segoe UI, Arial, sans-serif" font-size="33" font-weight="700" fill="#F1F3F4">HelmCodeCert #95</text>
+  <rect x="364" y="39" width="134" height="30" rx="15" fill="#172A45" stroke="#4285F4" stroke-width="1"/>
+  <text x="431" y="59" text-anchor="middle" font-family="Google Sans, Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#8AB4F8">helm v4.3.3</text>
+  <rect x="510" y="39" width="186" height="30" rx="15" fill="#132A1C" stroke="#34A853" stroke-width="1"/>
+  <text x="603" y="59" text-anchor="middle" font-family="Google Sans, Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#81C995">Core v1.7.0 (7 Pillars)</text>
+  <rect x="708" y="39" width="156" height="30" rx="15" fill="#281A38" stroke="#A142F4" stroke-width="1"/>
+  <text x="786" y="59" text-anchor="middle" font-family="Google Sans, Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#D7AEFB">Pure-Init Lean 4.37</text>
+
+  <text x="36" y="102" font-family="Google Sans, Inter, Segoe UI, Arial, sans-serif" font-size="15" fill="#BDC1C6">Pure-Init Lean 4.37.0 real-code formal verification of helm/helm v4.3.3 across 8 live 2026 advisories and 2 structural mutants</text>
+
+  <rect x="36" y="128" width="404" height="114" rx="14" fill="#1F2430" stroke="#3C4043" stroke-width="1.2"/>
+  <text x="56" y="158" font-family="Google Sans, Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#9AA0A6">ISOLATED TEMPDIR CVE-REINTRO</text>
+  <text x="56" y="198" font-family="Google Sans, Inter, Segoe UI, Arial, sans-serif" font-size="27" font-weight="700" fill="#8AB4F8">10 / 10 PASS_BUG_CAUGHT</text>
+  <text x="56" y="226" font-family="Google Sans, Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#9AA0A6">H01-H08 + M01-M02 · 0 mirages · CGO_ENABLED=0 · immutable</text>
+
+  <rect x="460" y="128" width="404" height="114" rx="14" fill="#1F2430" stroke="#3C4043" stroke-width="1.2"/>
+  <text x="480" y="158" font-family="Google Sans, Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#9AA0A6">DUAL-LAYER LIVE GO PARITY</text>
+  <text x="480" y="198" font-family="Google Sans, Inter, Segoe UI, Arial, sans-serif" font-size="27" font-weight="700" fill="#81C995">200 / 200 (r = 1.000)</text>
+  <text x="480" y="226" font-family="Google Sans, Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#9AA0A6">150 exported + 50 white-box · 0 drift · 0 inline stubs</text>
+
+  <rect x="36" y="258" width="404" height="114" rx="14" fill="#1F2430" stroke="#3C4043" stroke-width="1.2"/>
+  <text x="56" y="288" font-family="Google Sans, Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#9AA0A6">ZERO-CHOICE LEAN 4.37.0 TOWER</text>
+  <text x="56" y="328" font-family="Google Sans, Inter, Segoe UI, Arial, sans-serif" font-size="27" font-weight="700" fill="#D7AEFB">114 Public · 61 Pins</text>
+  <text x="56" y="356" font-family="Google Sans, Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#9AA0A6">113 [] + 1 [propext] · 10/10 neg refuted · 518 w/ Canon</text>
+
+  <rect x="460" y="258" width="404" height="114" rx="14" fill="#1F2430" stroke="#3C4043" stroke-width="1.2"/>
+  <text x="480" y="288" font-family="Google Sans, Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#9AA0A6">ANTI-GOODHART DUAL-TCB</text>
+  <text x="480" y="328" font-family="Google Sans, Inter, Segoe UI, Arial, sans-serif" font-size="27" font-weight="700" fill="#F28B82">0.66% Tier-1 Owned</text>
+  <text x="480" y="356" font-family="Google Sans, Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#9AA0A6">44 / 6,671 owned LOC (Vendor excluded) · 0 unsafe</text>
+
+  <text x="36" y="396" font-family="Google Sans, Inter, Segoe UI, Arial, sans-serif" font-size="14" fill="#9AA0A6">Independent research by Jordan D. Endres (ORCID 0009-0007-1081-324X) · Kubernetes Supply-Chain Security · MIT</text>
+</svg>

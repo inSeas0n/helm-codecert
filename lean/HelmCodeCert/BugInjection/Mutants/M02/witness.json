@@ -1,0 +1,17 @@
+{
+  "bug_id": "M02",
+  "category": "mutant",
+  "advisory_id": "HELM-MUTANT-M02-SUBCHART-BUDGET-RESET",
+  "ghsa_id": null,
+  "upstream_repo": "https://github.com/helm/helm",
+  "upstream_tag": "v4.3.3",
+  "upstream_commit": "cd79a8946f4c14b5c153fe988f14d0b2fe32f11c",
+  "target_files": [
+    "pkg/chart/v2/loader/load.go"
+  ],
+  "patch": "patches/M02.diff",
+  "patch_sha256": "4f2a015cf1f246d97b68aa5caf5ae0428b9fcf78bac3a081c8e0d7e6721493cc",
+  "lean_file": "lean/HelmCodeCert/BugInjection/Mutants/M02/Disproof.lean",
+  "lean_disproof_theorem": "HelmCodeCert.BugInjection.Mutants.M02.m02_mutated_violates_spec",
+  "witness_token": "WITNESS_M02_SUBCHART_BUDGET_RESET_BYPASS"
+}

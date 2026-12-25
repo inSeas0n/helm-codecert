@@ -1,0 +1,18 @@
+{
+  "bug_id": "H06",
+  "category": "historical_cve",
+  "advisory_id": "GHSA-57p9-mwjh-ccg7",
+  "ghsa_id": "GHSA-57p9-mwjh-ccg7",
+  "upstream_repo": "https://github.com/helm/helm",
+  "upstream_tag": "v4.3.3",
+  "upstream_commit": "cd79a8946f4c14b5c153fe988f14d0b2fe32f11c",
+  "target_files": [
+    "pkg/chart/loader/archive/budget.go",
+    "pkg/chart/v2/loader/load.go"
+  ],
+  "patch": "patches/H06.diff",
+  "patch_sha256": "6346a0c02df04391fe95f6285836acea9adbce7ac3b7e3c6dc2795cf6c87b553",
+  "lean_file": "lean/HelmCodeCert/BugInjection/Historical/H06/Disproof.lean",
+  "lean_disproof_theorem": "HelmCodeCert.BugInjection.Historical.H06.h06_reverted_violates_spec",
+  "witness_token": "WITNESS_H06_ARCHIVE_ENTRY_OR_DEPTH_DOS"
+}

@@ -1,0 +1,17 @@
+{
+  "bug_id": "H07",
+  "category": "historical_cve",
+  "advisory_id": "GHSA-93vf-7wpc-3qjq",
+  "ghsa_id": "GHSA-93vf-7wpc-3qjq",
+  "upstream_repo": "https://github.com/helm/helm",
+  "upstream_tag": "v4.3.3",
+  "upstream_commit": "cd79a8946f4c14b5c153fe988f14d0b2fe32f11c",
+  "target_files": [
+    "pkg/chart/common/util/jsonschema.go"
+  ],
+  "patch": "patches/H07.diff",
+  "patch_sha256": "59c55fc54e658bfc4da1c3e4ecda3bab6405ff08b991cfe3d0bdbef4ad341c2c",
+  "lean_file": "lean/HelmCodeCert/BugInjection/Historical/H07/Disproof.lean",
+  "lean_disproof_theorem": "HelmCodeCert.BugInjection.Historical.H07.h07_reverted_violates_spec",
+  "witness_token": "WITNESS_H07_JSONSCHEMA_REF_SSRF"
+}

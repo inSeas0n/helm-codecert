@@ -1,0 +1,31 @@
+{
+  "schema_version": "helm-live-audit-v1",
+  "ok": true,
+  "upstream_repo": "https://github.com/helm/helm",
+  "upstream_tag": "v4.3.3",
+  "upstream_commit": "cd79a8946f4c14b5c153fe988f14d0b2fe32f11c",
+  "status": "CLEAR_PUBLIC_PATCHED_UPSTREAM",
+  "auto_embargo_latched": false,
+  "ghsa_patched_verified": true,
+  "checks_passed": 17,
+  "checks_total": 17,
+  "checks": {
+    "H01_CVE-2026-35205_installer": true,
+    "H01_CVE-2026-35205_cmd": true,
+    "H02_GHSA-7jrj-346p-74mh": true,
+    "H03_CVE-2026-35204_metadata_v0": true,
+    "H03_CVE-2026-35204_metadata": true,
+    "H03_CVE-2026-35206_expand_v2": true,
+    "H03_CVE-2026-35206_expand_v3": true,
+    "H04_GHSA-qjw6-785x-f32h": true,
+    "H05_GHSA-pc4m-vgvp-h97q": true,
+    "H06_GHSA-57p9-mwjh-ccg7_entries": true,
+    "H06_GHSA-h9jf-x595-f46h_depth": true,
+    "H07_GHSA-93vf-7wpc-3qjq_file": true,
+    "H07_GHSA-93vf-7wpc-3qjq_http": true,
+    "H07_GHSA-93vf-7wpc-3qjq_https": true,
+    "H08_GHSA-2hw7-vh8c-mm54": true,
+    "M01_empty_digest_guard": true,
+    "M02_subchart_shared_budget": true
+  }
+}

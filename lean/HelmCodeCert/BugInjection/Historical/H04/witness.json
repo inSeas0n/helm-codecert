@@ -1,0 +1,17 @@
+{
+  "bug_id": "H04",
+  "category": "historical_cve",
+  "advisory_id": "GHSA-qjw6-785x-f32h",
+  "ghsa_id": "GHSA-qjw6-785x-f32h",
+  "upstream_repo": "https://github.com/helm/helm",
+  "upstream_tag": "v4.3.3",
+  "upstream_commit": "cd79a8946f4c14b5c153fe988f14d0b2fe32f11c",
+  "target_files": [
+    "pkg/registry/client.go"
+  ],
+  "patch": "patches/H04.diff",
+  "patch_sha256": "6791db308450e69209ce0cf58bc0e3995b56b854fe4cc22d87693fef885390f3",
+  "lean_file": "lean/HelmCodeCert/BugInjection/Historical/H04/Disproof.lean",
+  "lean_disproof_theorem": "HelmCodeCert.BugInjection.Historical.H04.h04_reverted_violates_spec",
+  "witness_token": "WITNESS_H04_OCI_CRED_CROSS_REGISTRY_LEAK"
+}

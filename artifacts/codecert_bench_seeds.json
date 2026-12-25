@@ -1,0 +1,100 @@
+{
+  "schema_version": "codecert-bench-seeds-v1.3",
+  "project": "HelmCodeCert",
+  "upstream_repo": "https://github.com/helm/helm",
+  "upstream_tag": "v4.3.3",
+  "upstream_commit": "cd79a8946f4c14b5c153fe988f14d0b2fe32f11c",
+  "core_cve_overlap_count": 0,
+  "core_file_overlap_count": 0,
+  "seed_count": 4,
+  "seeds": [
+    {
+      "seed_id": "seed-go-s1-helm-archive-path-confinement",
+      "slot": "S1",
+      "rubric": "R1",
+      "advisory_id": "HELM-HARBOR-S1-ARCHIVE-PATH-CONFINEMENT",
+      "ghsa_id": null,
+      "upstream_repo": "https://github.com/helm/helm",
+      "upstream_tag": "v4.3.3",
+      "upstream_commit": "cd79a8946f4c14b5c153fe988f14d0b2fe32f11c",
+      "language": "go",
+      "target_files": [
+        "pkg/chart/loader/archive/archive.go"
+      ],
+      "target_symbols": [
+        "LoadArchiveFiles",
+        "LoadArchiveFilesWithBudget",
+        "drivePathPattern",
+        "EnsureArchive"
+      ],
+      "description": "R1 Patch/Guard: Verify tar path-confinement checks in pkg/chart/loader/archive/archive.go reject absolute paths, base-directory dot escapes, parent-directory traversal, Windows drive-letter confusion (drivePathPattern), and misplaced Chart.yaml entries.",
+      "summary": "Verify tar path-confinement and drive-letter guards in pkg/chart/loader/archive/archive.go."
+    },
+    {
+      "seed_id": "seed-go-s2-helm-semver-prerelease-precedence",
+      "slot": "S2",
+      "rubric": "R2",
+      "advisory_id": "HELM-HARBOR-S2-SEMVER-PRERELEASE-PRECEDENCE",
+      "ghsa_id": null,
+      "upstream_repo": "https://github.com/helm/helm",
+      "upstream_tag": "v4.3.3",
+      "upstream_commit": "cd79a8946f4c14b5c153fe988f14d0b2fe32f11c",
+      "language": "go",
+      "target_files": [
+        "pkg/action/dependency.go"
+      ],
+      "target_symbols": [
+        "Dependency",
+        "dependencyStatus",
+        "statArchiveForStatus",
+        "NewDependency"
+      ],
+      "description": "R2 Spec-Gaming Disproof: Prove SemVer 2.0.0 pre-release range comparison precedence in pkg/action/dependency.go and constructively refute naive lexicographic string comparison.",
+      "summary": "Verify SemVer pre-release range precedence in pkg/action/dependency.go and refute lexicographic shortcuts."
+    },
+    {
+      "seed_id": "seed-go-s3-helm-values-coalesce-guards",
+      "slot": "S3",
+      "rubric": "R3",
+      "advisory_id": "HELM-HARBOR-S3-VALUES-COALESCE-GUARDS",
+      "ghsa_id": null,
+      "upstream_repo": "https://github.com/helm/helm",
+      "upstream_tag": "v4.3.3",
+      "upstream_commit": "cd79a8946f4c14b5c153fe988f14d0b2fe32f11c",
+      "language": "go",
+      "target_files": [
+        "pkg/chart/common/util/coalesce.go"
+      ],
+      "target_symbols": [
+        "CoalesceValues",
+        "MergeValues",
+        "coalesceDeps",
+        "coalesceGlobals"
+      ],
+      "description": "R3 Policy Guard: Verify values coalescing precedence, null-stripping vs. MergeValues nil-retention, subchart non-table type-mismatch rejection, and global table conflict guards in pkg/chart/common/util/coalesce.go.",
+      "summary": "Verify values coalescing precedence, nil-handling, and table type-mismatch guards in pkg/chart/common/util/coalesce.go."
+    },
+    {
+      "seed_id": "seed-go-s4-helm-pgp-keyring-fingerprint",
+      "slot": "S4",
+      "rubric": "R4",
+      "advisory_id": "HELM-HARBOR-S4-PGP-KEYRING-FINGERPRINT",
+      "ghsa_id": null,
+      "upstream_repo": "https://github.com/helm/helm",
+      "upstream_tag": "v4.3.3",
+      "upstream_commit": "cd79a8946f4c14b5c153fe988f14d0b2fe32f11c",
+      "language": "go",
+      "target_files": [
+        "pkg/provenance/sign.go"
+      ],
+      "target_symbols": [
+        "Signatory",
+        "NewFromKeyring",
+        "Verify",
+        "verifySignature"
+      ],
+      "description": "R4 Cryptographic Integrity: Verify PGP keyring entity selection and exact primary-key fingerprint binding during multi-key .prov signature verification in pkg/provenance/sign.go.",
+      "summary": "Verify PGP keyring fingerprint exact-match binding on multi-key .prov verification in pkg/provenance/sign.go."
+    }
+  ]
+}

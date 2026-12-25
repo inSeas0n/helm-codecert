@@ -1,0 +1,135 @@
+{
+  "schema_version": "helm-verify-all-v1",
+  "project": "HelmCodeCert",
+  "upstream_repo": "https://github.com/helm/helm",
+  "upstream_tag": "v4.3.3",
+  "upstream_commit": "cd79a8946f4c14b5c153fe988f14d0b2fe32f11c",
+  "ok": true,
+  "lean_tower": {
+    "ok": true,
+    "verify_axioms_rc": 0,
+    "challenge_rc": 0,
+    "audited_public_theorems": 114,
+    "zero_axiom_theorems": 113,
+    "propext_only_theorems": 1,
+    "disallowed_axioms": [],
+    "per_module_axioms": {
+      "HelmCodeCert.BugInjection.Historical": {
+        "zero": 57,
+        "propext": 0
+      },
+      "HelmCodeCert.BugInjection.Mutants": {
+        "zero": 12,
+        "propext": 0
+      },
+      "HelmCodeCert.Proofs.Compositional": {
+        "zero": 6,
+        "propext": 0
+      },
+      "HelmCodeCert.Proofs.DependencyArchiveBudgetProofs": {
+        "zero": 9,
+        "propext": 0
+      },
+      "HelmCodeCert.Proofs.PathAndOciScopeProofs": {
+        "zero": 10,
+        "propext": 0
+      },
+      "HelmCodeCert.Proofs.ProvenanceDigestProofs": {
+        "zero": 11,
+        "propext": 1
+      },
+      "HelmCodeCert.Proofs.SchemaAndHttpBoundsProofs": {
+        "zero": 8,
+        "propext": 0
+      }
+    },
+    "challenge_pins": 61,
+    "comparator_pins_exact_match": true,
+    "comparator_file_sha256_ok": true,
+    "neg_controls_rejected": 10,
+    "neg_controls_total": 10,
+    "neg_controls_bad": [],
+    "golden_vectors_total": 200,
+    "golden_vectors_sha256": "9c4e4a141d48629edd3db104ce9593453718c900691e47b071b38bc1293b4476",
+    "golden_vectors_replay_exact": true
+  },
+  "dual_tcb": {
+    "ok": true,
+    "strata_4_project_owned": {
+      "tier1_spec_loc": 44,
+      "tier2_model_loc": 204,
+      "disjoint_proof_lean_loc": 1911,
+      "verified_lean_loc": 2115,
+      "safe_host_loc": 4512,
+      "safe_host_go_loc": 1374,
+      "safe_host_python_loc": 3138,
+      "project_owned_total_loc": 6671,
+      "tier1_owned_pct": 0.6596,
+      "partition_sum_exact": true
+    },
+    "strata_5_full_repo": {
+      "project_owned_total_loc": 6671,
+      "stratum_5_vendored_canon_loc": 4806,
+      "stratum_5_vendored_canon_raw_lines": 5968,
+      "full_repo_total_loc": 11477,
+      "tier1_full_pct_informational": 0.3834
+    },
+    "violations": [],
+    "self_test": {
+      "ok": true,
+      "passed": true,
+      "checks_passed": 20,
+      "checks_total": 20,
+      "checks": {
+        "reject_unsafe_after_slash_star_string_literal": true,
+        "reject_compact_go_unsafe_and_cgo_import": true,
+        "reject_go_escaped_unsafe_and_cgo_import": true,
+        "accept_clean_go_with_comment_and_string_mentions": true,
+        "reject_compile_error_mirage": true,
+        "reject_silent_pass_mirage": true,
+        "reject_lean_sorry_after_dash_dash_string_literal": true,
+        "reject_lean_sorry_after_quote_char_literal": true,
+        "reject_lean_hole_after_primed_ident": true,
+        "reject_python_eval_after_string_literal": true,
+        "reject_python_multi_import_ctypes": true,
+        "reject_python_builtins_eval_exec_import": true,
+        "reject_python_importlib_ctypes": true,
+        "accept_clean_python_method_eval_and_strings": true,
+        "reject_lean_modifier_and_attr_axiom": true,
+        "reject_lean_sorry_after_french_quote_ident": true,
+        "reject_lean_interpolated_string_sorry": true,
+        "accept_clean_lean_interpolated_string_literal": true,
+        "count_lean_protected_local_attr_theorems": true,
+        "anti_goodhart_vendor_excluded": true
+      }
+    }
+  },
+  "pins_and_exports": {
+    "ok": true,
+    "core_pin_ok": true,
+    "upstream_pin_ok": true,
+    "hf_rows": 10,
+    "patch_3way_sha_ok": true,
+    "harbor_seeds_count": 4,
+    "harbor_disjoint_ok": true,
+    "cve_reintro_passed": 10,
+    "cve_reintro_ok": true,
+    "live_audit_ok": true,
+    "go_parity_ok": true,
+    "trust_boundary_disk_parity_ok": true,
+    "rc_trust_boundary_ok": true
+  },
+  "text_hygiene": {
+    "ok": true,
+    "crlf_files": [],
+    "host_path_leaks": [],
+    "forbidden_label_leaks": [],
+    "sibling_slug_leaks": []
+  },
+  "sha256sums": {
+    "ok": true,
+    "listed": 142,
+    "mismatches": [],
+    "missing_tracked": []
+  }
+}

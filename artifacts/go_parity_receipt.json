@@ -1,0 +1,66 @@
+{
+  "schema_version": "helm-parity-receipt-v1",
+  "verdict": "PASS_EXACT_PARITY",
+  "ok": true,
+  "upstream_repo": "https://github.com/helm/helm",
+  "upstream_tag": "v4.3.3",
+  "upstream_commit": "cd79a8946f4c14b5c153fe988f14d0b2fe32f11c",
+  "golden_vectors_sha256": "9c4e4a141d48629edd3db104ce9593453718c900691e47b071b38bc1293b4476",
+  "cgo_enabled": false,
+  "inline_reimplementations": 0,
+  "total_vectors": 200,
+  "agreed_vectors": 200,
+  "agreement_rate": 1.0,
+  "max_abs_drift": 0.0,
+  "integer_gate_20agr_ge_17tot": true,
+  "pearson_r": 1.0,
+  "epistemic_null_n_ge_5": true,
+  "layer_1a_vectors": 150,
+  "layer_1b_whitebox_suites": {
+    "plugin_installer_h01": 20,
+    "plugin_metadata_h03": 10,
+    "dep_build_h05": 20
+  },
+  "per_suite": {
+    "H01": {
+      "total": 20,
+      "agreed": 20
+    },
+    "H02": {
+      "total": 20,
+      "agreed": 20
+    },
+    "H03": {
+      "total": 20,
+      "agreed": 20
+    },
+    "H04": {
+      "total": 20,
+      "agreed": 20
+    },
+    "H05": {
+      "total": 20,
+      "agreed": 20
+    },
+    "H06": {
+      "total": 20,
+      "agreed": 20
+    },
+    "H07": {
+      "total": 20,
+      "agreed": 20
+    },
+    "H08": {
+      "total": 20,
+      "agreed": 20
+    },
+    "M01": {
+      "total": 20,
+      "agreed": 20
+    },
+    "M02": {
+      "total": 20,
+      "agreed": 20
+    }
+  }
+}
