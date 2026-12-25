@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 412" width="900" height="412" role="img" aria-label="HelmCodeCert (#95) v1.0.0 Verification Hero (Light)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 412" width="900" height="412" role="img" aria-label="HelmCodeCert (#97) v1.0.0 Verification Hero (Light)">
   <defs>
     <linearGradient id="hcc-bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF"/>
@@ -15,7 +15,7 @@
   <rect x="2" y="2" width="896" height="408" rx="18" fill="url(#hcc-bg-light)" stroke="#DADCE0" stroke-width="1.5"/>
   <rect x="20" y="16" width="860" height="4" rx="2" fill="url(#hcc-bar-light)"/>
 
-  <text x="36" y="66" font-family="Google Sans, Inter, Segoe UI, Arial, sans-serif" font-size="33" font-weight="700" fill="#1F1F1F">HelmCodeCert #95</text>
+  <text x="36" y="66" font-family="Google Sans, Inter, Segoe UI, Arial, sans-serif" font-size="33" font-weight="700" fill="#1F1F1F">HelmCodeCert #97</text>
   <rect x="364" y="39" width="134" height="30" rx="15" fill="#E8F0FE" stroke="#AECBFA" stroke-width="1"/>
   <text x="431" y="59" text-anchor="middle" font-family="Google Sans, Inter, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#174EA6">helm v4.3.3</text>
   <rect x="510" y="39" width="186" height="30" rx="15" fill="#E6F4EA" stroke="#A8DAB5" stroke-width="1"/>

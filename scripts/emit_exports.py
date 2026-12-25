@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Emit canonical upstream_pin.json, cve_reintro_spec.json, hf_bug_injection_export.json (v1.4),
 strictly HF-disjoint Harbor 1.3 codecert_bench_seeds.json, and BugInjection witness metadata
-for HelmCodeCert (#95, `helm/helm v4.3.3`).
+for HelmCodeCert (#97, `helm/helm v4.3.3`).
 """
 
 from __future__ import annotations

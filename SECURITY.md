@@ -2,7 +2,7 @@
 
 ## Scope
 
-`HelmCodeCert` (`helm-codecert`, `#95`) is a defensive formal verification and
+`HelmCodeCert` (`helm-codecert`, `#97`) is a defensive formal verification and
 bug-reintroduction benchmark suite targeting already-patched 2026 security
 advisories and supply-chain invariants in `helm/helm` pinned read-only at
 release tag `v4.3.3` (commit `cd79a8946f4c14b5c153fe988f14d0b2fe32f11c`,

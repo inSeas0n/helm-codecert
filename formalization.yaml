@@ -1,7 +1,7 @@
 version: "v0.4"
 project:
   name: "HelmCodeCert"
-  title: "HelmCodeCert (#95): Pure-Init Lean 4.37.0 Real-Code Formal Verification of helm/helm v4.3.3"
+  title: "HelmCodeCert (#97): Pure-Init Lean 4.37.0 Real-Code Formal Verification of helm/helm v4.3.3"
   version: "1.0.0"
   repository: "https://github.com/inSeas0n/helm-codecert"
   license: "MIT"

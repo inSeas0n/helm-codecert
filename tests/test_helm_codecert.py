@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Comprehensive verification and hygiene test suite for HelmCodeCert (#95, `helm/helm v4.3.3`)."""
+"""Comprehensive verification and hygiene test suite for HelmCodeCert (#97, `helm/helm v4.3.3`)."""
 
 from __future__ import annotations
 

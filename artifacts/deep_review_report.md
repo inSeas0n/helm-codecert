@@ -1,4 +1,4 @@
-# Deep Review Report — `HelmCodeCert` (`#95`, `v1.0.0`)
+# Deep Review Report — `HelmCodeCert` (`#97`, `v1.0.0`)
 
 **Repository:** `helm-codecert`  
 **Target Upstream:** `helm/helm v4.3.3` (`cd79a8946f4c14b5c153fe988f14d0b2fe32f11c`, Apache-2.0)  

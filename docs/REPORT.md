@@ -1,4 +1,4 @@
-# HelmCodeCert Technical Report (`#95`, `v1.0.0`)
+# HelmCodeCert Technical Report (`#97`, `v1.0.0`)
 
 **Author:** Jordan D. Endres (`Independent Researcher`, Madison, WI, ORCID `0009-0007-1081-324X`, `https://jordanendres.com`)  
 **Tooling & Proof Co-Engineering:** Gemini 4 Neon xHigh  
@@ -7,7 +7,7 @@
 
 ## 1. Executive Summary
 
-`HelmCodeCert` (`#95`) formally models, proves, and empirically cross-checks **ten supply-chain security invariants** in `helm/helm v4.3.3`: eight live 2026 security advisories (`H01`–`H08`) and two structural boundary mutants (`M01`–`M02`). Every security property is anchored in a minimal Tier-1 specification (`lean/HelmCodeCert/Spec/SecuritySpec.lean`, `44` LOC, `0.6596%` of project-owned LOC), proved universally in Pure-Init Lean `4.37.0` consuming vendored `ConstellationCore v1.7.0` (`10.5281/zenodo.25640207`) across seven verified pillars (`BugCert`, `CryptoPrim`, `ByteSec`, `Protocol`, `WireJson`, `CertComb`, `PairwiseWitness`), constructively falsified against explicit reverted/mutated models under `BugInjection/`, cross-checked across **200/200** balanced live Pure-Go (`CGO_ENABLED=0`) parity vectors (`agreement_rate = 1.0`, `max_abs_drift = 0.0`, `pearson_r = 1.0`), and validated via **10/10** isolated `TemporaryDirectory()` CVE-reintroduction runs (`PASS_BUG_CAUGHT`, `live_repo_unchanged: true`).
+`HelmCodeCert` (`#97`) formally models, proves, and empirically cross-checks **ten supply-chain security invariants** in `helm/helm v4.3.3`: eight live 2026 security advisories (`H01`–`H08`) and two structural boundary mutants (`M01`–`M02`). Every security property is anchored in a minimal Tier-1 specification (`lean/HelmCodeCert/Spec/SecuritySpec.lean`, `44` LOC, `0.6596%` of project-owned LOC), proved universally in Pure-Init Lean `4.37.0` consuming vendored `ConstellationCore v1.7.0` (`10.5281/zenodo.25640207`) across seven verified pillars (`BugCert`, `CryptoPrim`, `ByteSec`, `Protocol`, `WireJson`, `CertComb`, `PairwiseWitness`), constructively falsified against explicit reverted/mutated models under `BugInjection/`, cross-checked across **200/200** balanced live Pure-Go (`CGO_ENABLED=0`) parity vectors (`agreement_rate = 1.0`, `max_abs_drift = 0.0`, `pearson_r = 1.0`), and validated via **10/10** isolated `TemporaryDirectory()` CVE-reintroduction runs (`PASS_BUG_CAUGHT`, `live_repo_unchanged: true`).
 
 ## 2. Verified Security Invariants (`H01`–`H08`, `M01`–`M02`, `HM09`–`HM10`)
 

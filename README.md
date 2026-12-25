@@ -1,10 +1,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img alt="HelmCodeCert (#95) v1.0.0 Verification Hero" src="assets/hero-light.svg" width="900">
+  <img alt="HelmCodeCert (#97) v1.0.0 Verification Hero" src="assets/hero-light.svg" width="900">
 </picture>
 
-# HelmCodeCert (`#95`, `v1.0.0`)
+# HelmCodeCert (`#97`, `v1.0.0`)
 
 Machine-checked **Pure-Init Lean 4.37.0** real-code formal verification of [`helm/helm v4.3.3`](https://github.com/helm/helm/tree/v4.3.3) (commit `cd79a8946f4c14b5c153fe988f14d0b2fe32f11c`, `Apache-2.0`), covering **8 live 2026 security advisories (`H01`–`H08`)** and **2 structural mutants (`M01`–`M02`)**, paired with **200/200 live Pure-Go (`CGO_ENABLED=0`) parity vectors (`r = 1.0`, `max_abs_drift = 0.0`)**, **10/10 isolated TempDir CVE-reintroduction catches**, vendored **`ConstellationCore v1.7.0`** (`7/13` pillars, `PIN_VERIFIED`, `0` duplicates), and **Palomar multi-kernel replay**.
 

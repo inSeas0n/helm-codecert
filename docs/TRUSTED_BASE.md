@@ -1,4 +1,4 @@
-# Trusted Computing Base & Modeling Boundaries (`HelmCodeCert #95 v1.0.0`)
+# Trusted Computing Base & Modeling Boundaries (`HelmCodeCert #97 v1.0.0`)
 
 ## 1. Anti-Goodhart Dual-TCB Partition
 

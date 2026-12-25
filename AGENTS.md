@@ -1,4 +1,4 @@
-# AGENTS.md — HelmCodeCert (`#95`)
+# AGENTS.md — HelmCodeCert (`#97`)
 
 Repo: `helm-codecert` (`v1.0.0`, Pure-Init Lean `4.37.0` + Pure-Go `CGO_ENABLED=0` verification of `helm/helm v4.3.3`, `cd79a8946f4c14b5c153fe988f14d0b2fe32f11c`, consuming `ConstellationCore v1.7.0` across 7 pillars).
 

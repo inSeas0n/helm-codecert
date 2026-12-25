@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use HelmCodeCert in academic or security-engineering work, please cite it as below."
 type: software
-title: "HelmCodeCert (#95): Pure-Init Lean 4.37.0 Real-Code Formal Verification of helm/helm v4.3.3"
+title: "HelmCodeCert (#97): Pure-Init Lean 4.37.0 Real-Code Formal Verification of helm/helm v4.3.3"
 version: "1.0.0"
 date-released: "2026-12-25"
 license: MIT

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deterministic single-entry verifier for HelmCodeCert (#95, `helm/helm v4.3.3`).
+"""Deterministic single-entry verifier for HelmCodeCert (#97, `helm/helm v4.3.3`).
 
 Emits a deterministic JSON report (`artifacts/verify_all_report.json`) with zero volatile
 timestamps or `elapsed_sec` fields so repeated `--strict` runs produce zero diff.
