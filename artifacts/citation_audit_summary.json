@@ -1,0 +1,83 @@
+{
+  "schema_version": "helm-citation-audit-summary-v1",
+  "manuscript": "docs/REPORT.md",
+  "parse_model": "gemini-4-neon-xhigh",
+  "compare_model": "gemini-4-neon-xhigh",
+  "claim_model": "gemini-4-neon-xhigh",
+  "ok": true,
+  "status": "OK",
+  "total_references": 6,
+  "verified_count": 6,
+  "correct_count": 4,
+  "software_and_archive_verified_count": 2,
+  "minor_inconsistency": 0,
+  "major_inconsistency": 0,
+  "fabricated_references": 0,
+  "unresolved_count": 0,
+  "skipped_count": 2,
+  "claim_fact_check": {
+    "fulltext_checked_claims": 2,
+    "supported": 1,
+    "inconclusive": 1,
+    "contradicted": 0,
+    "no_fulltext": 67
+  },
+  "references": [
+    {
+      "ref_id": "ref-1",
+      "status": "SKIPPED",
+      "web_verified": true,
+      "matched_source": "web_search",
+      "title": "Helm v4.3.3: The Kubernetes Package Manager",
+      "year": "2026",
+      "url": "https://github.com/helm/helm/tree/v4.3.3"
+    },
+    {
+      "ref_id": "ref-2",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "title": "The Lean 4 Theorem Prover and Programming Language",
+      "year": "2021",
+      "doi": "10.1007/978-3-030-79876-5_37",
+      "openalex_id": "W3178506813",
+      "fulltext_source": "openalex"
+    },
+    {
+      "ref_id": "ref-3",
+      "status": "CORRECT",
+      "matched_source": "web_search",
+      "title": "Secure Hash Standard (SHS)",
+      "year": "2015",
+      "doi": "10.6028/NIST.FIPS.180-4"
+    },
+    {
+      "ref_id": "ref-4",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "title": "HTTP Semantics",
+      "year": "2022",
+      "doi": "10.17487/rfc9110",
+      "openalex_id": "W4281737183"
+    },
+    {
+      "ref_id": "ref-5",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "title": "Robust Passive Quantum Memory in Three Dimensions, Part I: Thermal and Zero-Temperature Perturbative Stability",
+      "year": "2026",
+      "doi": "10.48550/arxiv.2611.21749",
+      "arxiv_id": "2611.21749",
+      "openalex_id": "W7236226713"
+    },
+    {
+      "ref_id": "ref-6",
+      "status": "SKIPPED",
+      "local_pin_verified": true,
+      "matched_source": "zenodo_doi_pin",
+      "title": "ConstellationCore v1.7.0",
+      "year": "2026",
+      "doi": "10.5281/zenodo.25640207",
+      "concept_doi": "10.5281/zenodo.25448872"
+    }
+  ]
+}
