@@ -4,6 +4,14 @@ type: software
 title: "HelmCodeCert (#97): Pure-Init Lean 4.37.0 Real-Code Formal Verification of helm/helm v4.3.3"
 version: "1.0.0"
 date-released: "2026-12-25"
+doi: "10.5281/zenodo.25647582"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25647582"
+    description: "Zenodo archival DOI for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25647581"
+    description: "Zenodo concept DOI representing all versions (latest release)"
 license: MIT
 repository-code: "https://github.com/inSeas0n/helm-codecert"
 url: "https://jordanendres.com"
